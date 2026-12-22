@@ -3,7 +3,7 @@
 /**
  * Plugin Name: new-plugin-name-placeholder
  * Description: new-plugin-name-placeholder
- * Version: 1.0.0
+ * Version: 1.0.2
  * Author: Toby Batch <tech@nfn.org.uk>
  * License: MIT
  */

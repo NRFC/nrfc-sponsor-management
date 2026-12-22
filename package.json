@@ -1,6 +1,6 @@
 {
   "name": "new-plugin-name-placeholder",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": "MIT",
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
