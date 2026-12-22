@@ -1,0 +1,25 @@
+{
+  "name": "nrfc/nrfc_sponsor_management",
+  "description": "nrfc_sponsor_management plugin for wordpress",
+  "type": "wordpress-plugin",
+  "require-dev": {
+    "brain/monkey": "^2.6",
+    "phpunit/phpunit": "^11.5"
+  },
+  "autoload": {
+    "classmap": [
+      "src/"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "nrfc_sponsor_management\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit --configuration phpunit.xml.dist"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
